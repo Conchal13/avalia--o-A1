@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Chamado } from "../models/Chamado";
+import { Chamado } from "../models/chamado";
 import axios from "axios";
 
 export default function ListarChamados() {

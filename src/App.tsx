@@ -1,5 +1,5 @@
 import React from 'react';
-import ListarChamados from '../components/ListarChamados';
+import ListarChamados from './components/ListarChamados';
 
 function App() {
   return (
